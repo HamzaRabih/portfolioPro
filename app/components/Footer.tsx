@@ -1,7 +1,12 @@
+"use client";
+
 import Link from "next/link";
 import { Github, Linkedin, Mail, Code2 } from "lucide-react";
+import { useLanguage } from "@/lib/LanguageContext";
 
 export default function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="border-t border-white/10 bg-bg-primary/70 py-10 backdrop-blur-xl">
       <div className="section-shell flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
@@ -12,19 +17,19 @@ export default function Footer() {
             </span>
             Hamza RABIH
           </div>
-          <p className="mt-3 max-w-md text-sm text-text-secondary">Construisons l'avenir digital ensemble.</p>
-          <p className="mt-2 text-xs text-text-secondary">© 2025 Hamza RABIH — Casablanca, Maroc</p>
+          <p className="mt-3 max-w-md text-sm text-text-secondary">{t("footer.tagline")}</p>
+          <p className="mt-2 text-xs text-text-secondary">{t("footer.copyright")}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-5 text-sm text-text-secondary">
           <Link href="#services" className="transition hover:text-text-primary">
-            Services
+            {t("navbar.services")}
           </Link>
           <Link href="#projects" className="transition hover:text-text-primary">
-            Projets
+            {t("footer.projects")}
           </Link>
           <Link href="#contact" className="transition hover:text-text-primary">
-            Contact
+            {t("navbar.contact")}
           </Link>
         </div>
 

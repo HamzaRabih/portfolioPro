@@ -1,0 +1,219 @@
+{
+  "common": {
+    "language": "English",
+    "en": "English",
+    "fr": "Français"
+  },
+  "navbar": {
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "openMenu": "Open menu"
+  },
+  "hero": {
+    "location": "Casablanca, Morocco",
+    "title": "Fullstack Engineer",
+    "titleHighlight": "ERP & AI Expert",
+    "subtitle": "I transform your business processes into intelligent digital solutions to save time, ensure reliable execution and accelerate growth.",
+    "cta": "View my services",
+    "stats": {
+      "experience": "years of experience",
+      "projects": "projects delivered",
+      "industries": "industries covered"
+    },
+    "focus": "SMEs, industries, pharmaceuticals and e-commerce",
+    "stack": "Java Spring Boot, Angular, ERP Sage, ODOO, Magento, Adobe Commerce, Python, LangChain",
+    "terminal": "Mobile Terminal",
+    "keywords": "ERP • AI • Web • E-commerce",
+    "market": "Market Focus",
+    "tech": "Main Stack"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "About Me",
+    "copy": "Software engineer based in Casablanca, with 3 years of experience in web development, ERP integration and AI automation. My approach focuses on reliable, useful solutions aligned with your business processes.",
+    "experienceFormation": "Experience & Education",
+    "timeline": {
+      "pharma": {
+        "title": "Pharmaceutical Industry",
+        "period": "Business experience",
+        "text": "Development of production-oriented solutions for stock, operations and support in pharmaceutical contexts."
+      },
+      "commerce": {
+        "title": "Import / Export Trade",
+        "period": "Business experience",
+        "text": "Design of management and automation tools to streamline exchanges, flows and operations tracking."
+      },
+      "university": {
+        "title": "University",
+        "period": "Education",
+        "text": "Master's degree in Computer Engineering, Big Data and Cloud Computing, complemented by a Bachelor's degree in Computer Engineering."
+      }
+    }
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "What I Build For You",
+    "subtitle": "Digital solutions designed for your business, your production constraints and your performance needs.",
+    "development": {
+      "title": "Development & Hosting",
+      "summary": "Custom application development, modern architecture and production-ready delivery.",
+      "bullet1": "Development of custom websites and applications",
+      "bullet2": "Customized e-commerce solutions: Magento, Adobe Commerce, WooCommerce with ERP integration",
+      "bullet3": "Hosting, deployment, maintenance, microservices and scalability"
+    },
+    "erp": {
+      "title": "ERP & Information Systems",
+      "summary": "ERP integration and optimization of business flows to structure operations and ensure data reliability.",
+      "bullet1": "Configuration and consulting for Sage 100 / Sage X3",
+      "bullet2": "ODOO implementation and configuration",
+      "bullet3": "LIMS integration, CRM, ERP migration and optimization"
+    },
+    "ai": {
+      "title": "Artificial Intelligence & Automation",
+      "summary": "AI agents, document RAG and intelligent automation to accelerate repetitive tasks.",
+      "bullet1": "Custom AI models for sales, procurement and inventory",
+      "bullet2": "Autonomous AI agents to automate repetitive tasks",
+      "bullet3": "ERP AI Agent for Sage 100 and ODOO with quote creation and bank reconciliation"
+    },
+    "details": "Details",
+    "popular": "Popular",
+    "new": "New",
+    "learnMore": "Learn more",
+    "requestQuote": "Request a quote"
+  },
+  "projects": {
+    "kicker": "Portfolio",
+    "title": "Completed Projects",
+    "subtitle": "An overview of ERP, AI, web and industry projects designed to generate real operational impact.",
+    "filters": {
+      "all": "All",
+      "ERP": "ERP",
+      "IA": "AI",
+      "Web": "Web",
+      "Industrie": "Industry"
+    },
+    "items": {
+      "agentErp": {
+        "title": "ERP AI Agent – Sage 100",
+        "description": "Automation of quote creation, bank reconciliation and inventory management through AI conversations for an import/export trade client.",
+        "tag": "🤖 AI • 🏢 ERP"
+      },
+      "suiviProduction": {
+        "title": "Industrial Production Monitoring",
+        "description": "Real-time monitoring of machine downtime with automatic calculation of OEE, OPE and ORE indicators for a pharmaceutical industry client.",
+        "tag": "🏭 Industry"
+      },
+      "gestionStock": {
+        "title": "Inventory & Maintenance Management",
+        "description": "Spare parts management and machine maintenance system for a pharmaceutical industry client.",
+        "tag": "🏭 Industry"
+      },
+      "ecommerce": {
+        "title": "Professional E-commerce Website",
+        "description": "Development of a modern, fast and scalable e-commerce site to sell online and improve the customer experience.",
+        "tag": "🛒 E-commerce"
+      },
+      "assistantIa": {
+        "title": "Intelligent Document AI Assistant",
+        "description": "An assistance solution that quickly retrieves the right information from your documents and visuals to answer business questions and help your teams daily.",
+        "tag": "🤖 AI"
+      },
+      "recrutement": {
+        "title": "Recruitment Tracking Application",
+        "description": "Cloud application for tracking recruitment operations and administrative tasks related to the HR process for a recruitment agency.",
+        "tag": "🌐 Web"
+      },
+      "migrationSage": {
+        "title": "Sage 100 Configuration & Migration",
+        "description": "Complete IT system audit, Sage 100 configuration and techno-functional migration of existing data to optimize the company's financial and administrative management.",
+        "tag": "🏢 ERP"
+      },
+      "odoo": {
+        "title": "ODOO ERP Implementation",
+        "description": "Complete ODOO implementation including functional configuration, business module setup and deployment of a secure, high-performance cloud hosting infrastructure.",
+        "tag": "🏢 ERP"
+      }
+    }
+  },
+  "whyme": {
+    "kicker": "Trust",
+    "title": "Why Me?",
+    "reasons": {
+      "fast": {
+        "title": "Fast delivery",
+        "text": "Agile/Scrum structured projects for optimal time-to-market and clear execution."
+      },
+      "production": {
+        "title": "Production-ready code",
+        "text": "CI/CD, tests, documentation and best practices integrated from the start."
+      },
+      "expertise": {
+        "title": "Rare expertise",
+        "text": "Java + AI + ERP: a differentiating combination in the Moroccan market."
+      },
+      "client": {
+        "title": "Client follow-up",
+        "text": "Support, maintenance and post-delivery iterations to secure the value created."
+      }
+    }
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Let's Talk About Your Project",
+    "subtitle": "Available for freelance missions, with a clear, fast and results-oriented approach.",
+    "available": "Available",
+    "location": "Casablanca, Morocco",
+    "certification": "EF SET C1 Advanced Certified",
+    "successTitle": "Message sent",
+    "successMessage": "I'll get back to you quickly.",
+    "sendError": "Unable to send message at the moment.",
+    "form": {
+      "fullName": "Full name",
+      "professionalEmail": "Professional email",
+      "needTypeLabel": "Type of need",
+      "budgetLabel": "Estimated budget",
+      "messageLabel": "Message",
+      "sendButton": "Send message",
+      "sending": "Sending...",
+      "chooseNeed": "Choose a need",
+      "chooseBudget": "Choose a budget",
+      "describeProject": "Describe your project, objectives and constraints.",
+      "options": {
+        "needWebdev": "Web Development",
+        "needErp": "ERP",
+        "needAi": "AI Agent",
+        "needOther": "Other",
+        "budgetSmall": "< 5,000 MAD",
+        "budgetMedium": "5K–20K MAD",
+        "budgetLarge": "20K–50K MAD",
+        "budgetXL": "> 50K MAD"
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "emailInvalid": "Invalid email",
+        "needRequired": "Choose a need",
+        "budgetRequired": "Choose a budget",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    }
+  },
+  "techstack": {
+    "kicker": "Stack",
+    "title": "My Tech Arsenal",
+    "groups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "ai": "AI & Data",
+      "erp": "ERP",
+      "devops": "DevOps",
+      "db": "DB"
+    }
+  },
+  "footer": {
+    "tagline": "Let's build the digital future together.",
+    "projects": "Projects",
+    "copyright": "© 2025 Hamza RABIH — Casablanca, Morocco"
+  }
+}

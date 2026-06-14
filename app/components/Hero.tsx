@@ -1,15 +1,10 @@
 "use client";
 
+import { ArrowRight, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
-import { Sparkles, ArrowRight } from "lucide-react";
-import TerminalAnimation from "@/app/components/TerminalAnimation";
 import { useEffect, useState } from "react";
-
-const stats = [
-  { label: "années d'expérience", value: 3, suffix: "+" },
-  { label: "projets livrés", value: 10, suffix: "+" },
-  { label: "industries couvertes", value: 3, suffix: "" }
-];
+import { useLanguage } from "@/lib/LanguageContext";
+import TerminalAnimation from "@/app/components/TerminalAnimation";
 
 function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   const [count, setCount] = useState(0);
@@ -39,36 +34,59 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   );
 }
 
-export default function Hero() {
-  return (
-    <section id="top" className="relative pt-32 lg:pt-36">
-      <div className="absolute inset-0 -z-10 overflow-hidden">
-        <div className="blob blob-blue left-10 top-24 h-64 w-64 animate-floatSlow" />
-        <div className="blob blob-purple right-10 top-20 h-80 w-80 animate-floatSlow [animation-delay:2s]" />
-        <div className="blob blob-cyan bottom-0 left-1/3 h-72 w-72 animate-floatSlow [animation-delay:4s]" />
-        <div className="grid-dots absolute inset-0 opacity-70" />
-      </div>
+const STATS_CONFIG = [
+  { key: "experience", value: 3, suffix: "+" },
+  { key: "projects", value: 10, suffix: "+" },
+  { key: "industries", value: 3, suffix: "" }
+] as const;
 
-      <div className="section-shell grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-        <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }} className="max-w-2xl">
-          <span className="section-kicker">Casablanca, Maroc</span>
-          <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight sm:text-5xl lg:text-7xl">
-            Ingénieur Fullstack <span className="text-gradient"> Expert ERP &  IA</span>
+export default function Hero() {
+  const { t } = useLanguage();
+
+  const stats = STATS_CONFIG.map((s) => ({
+    key: s.key,
+    value: s.value,
+    suffix: s.suffix,
+    label: t(`hero.stats.${s.key}`)
+  }));
+
+  return (
+    <section className="relative flex min-h-screen items-center py-32 lg:py-40" id="top">
+      <div className="section-shell grid gap-12 lg:grid-cols-2 lg:gap-20">
+        <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-text-secondary">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-accent-cyan" />
+            {t("hero.location")}
+          </div>
+
+          <h1 className="mt-6 font-display text-5xl font-extrabold leading-[1.1] tracking-tight text-text-primary sm:text-6xl xl:text-7xl">
+            {t("hero.title")}
+            <br />
+            <span className="bg-gradient-to-r from-accent-blue via-accent-cyan to-accent-purple bg-clip-text text-transparent">
+              {t("hero.titleHighlight")}
+            </span>
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-8 text-text-secondary sm:text-lg">
-            Je transforme vos processus métier en solutions digitales intelligentes pour gagner du temps, fiabiliser l'exécution et accélérer la croissance.
+
+          <p className="mt-6 max-w-xl text-lg leading-8 text-text-secondary">
+            {t("hero.subtitle")}
           </p>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="#services" className="cta-button">
-              Voir mes services
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#services" className="cta-button animate-pulseGlow">
+              {t("hero.cta")}
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-3">
             {stats.map((stat, index) => (
-              <motion.div key={stat.label} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 * index + 0.15 }} className="glass-card rounded-3xl p-4">
+              <motion.div
+                key={stat.key}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1 * index + 0.15 }}
+                className="glass-card rounded-3xl p-4"
+              >
                 <AnimatedCounter value={stat.value} suffix={stat.suffix} />
                 <p className="mt-1 text-sm text-text-secondary">{stat.label}</p>
               </motion.div>
@@ -76,11 +94,16 @@ export default function Hero() {
           </div>
         </motion.div>
 
-        <motion.div initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.55, delay: 0.15 }} className="relative">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.55, delay: 0.15 }}
+          className="relative"
+        >
           <div className="lg:hidden">
             <div className="glass-card rounded-[28px] p-5 text-center">
-              <p className="font-mono text-sm text-accent-cyan">Terminal mobile</p>
-              <p className="mt-3 text-lg font-semibold">ERP • IA • Web • E-commerce</p>
+              <p className="font-mono text-sm text-accent-cyan">{t("hero.terminal")}</p>
+              <p className="mt-3 text-lg font-semibold">{t("hero.keywords")}</p>
             </div>
           </div>
 
@@ -92,16 +115,16 @@ export default function Hero() {
             <div className="glass-card rounded-3xl p-5">
               <div className="mb-2 flex items-center gap-2 text-sm text-text-secondary">
                 <Sparkles className="h-4 w-4 text-accent-cyan" />
-                Focus marché
+                {t("hero.market")}
               </div>
-              <p className="text-lg font-semibold text-text-primary">PME, industries, pharmaceutiques et e-commerce</p>
+              <p className="text-lg font-semibold text-text-primary">{t("hero.focus")}</p>
             </div>
             <div className="glass-card rounded-3xl p-5">
               <div className="mb-2 flex items-center gap-2 text-sm text-text-secondary">
                 <Sparkles className="h-4 w-4 text-accent-purple" />
-                Stack phare
+                {t("hero.tech")}
               </div>
-              <p className="text-lg font-semibold text-text-primary">Java Spring Boot, Angular, ERP Sage, ODOO, Python, LangChain</p>
+              <p className="text-lg font-semibold text-text-primary">{t("hero.stack")}</p>
             </div>
           </div>
         </motion.div>

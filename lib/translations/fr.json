@@ -1,0 +1,219 @@
+{
+  "common": {
+    "language": "Français",
+    "en": "English",
+    "fr": "Français"
+  },
+  "navbar": {
+    "about": "À propos",
+    "services": "Services",
+    "projects": "Projets",
+    "contact": "Contact",
+    "openMenu": "Ouvrir le menu"
+  },
+  "hero": {
+    "location": "Casablanca, Maroc",
+    "title": "Ingénieur Fullstack",
+    "titleHighlight": "Expert ERP & IA",
+    "subtitle": "Je transforme vos processus métier en solutions digitales intelligentes pour gagner du temps, fiabiliser l'exécution et accélérer la croissance.",
+    "cta": "Voir mes services",
+    "stats": {
+      "experience": "années d'expérience",
+      "projects": "projets livrés",
+      "industries": "industries couvertes"
+    },
+    "focus": "PME, industries, pharmaceutiques et e-commerce",
+    "stack": "Java Spring Boot, Angular, ERP Sage, ODOO, Magento, Adobe Commerce, Python, LangChain",
+    "terminal": "Terminal mobile",
+    "keywords": "ERP • IA • Web • E-commerce",
+    "market": "Focus marché",
+    "tech": "Stack phare"
+  },
+  "about": {
+    "kicker": "À propos",
+    "title": "Qui suis-je ?",
+    "copy": "Ingénieur logiciel basé à Casablanca, avec 3 ans d'expérience dans le développement web, l'intégration ERP et l'automatisation IA. Mon approche vise des solutions fiables, utiles et alignées sur vos processus métiers.",
+    "experienceFormation": "Expérience & formation",
+    "timeline": {
+      "pharma": {
+        "title": "Industrie pharmaceutique",
+        "period": "Expérience métier",
+        "text": "Développement de solutions orientées production, stock, opérations et support pour des contextes pharma."
+      },
+      "commerce": {
+        "title": "Négoce import / export",
+        "period": "Expérience métier",
+        "text": "Conception d'outils de gestion et d'automatisation pour fluidifier les échanges, les flux et le suivi des opérations."
+      },
+      "university": {
+        "title": "Université",
+        "period": "Formation",
+        "text": "Master d'Université en Ingénierie Informatique, Big Data et Cloud Computing, complété par une Licence en Génie Informatique."
+      }
+    }
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "Ce que je construis pour vous",
+    "subtitle": "Des solutions digitales pensées pour votre métier, vos contraintes de production et votre besoin de performance.",
+    "development": {
+      "title": "Développement & Hébergement",
+      "summary": "Développement d'applications sur mesure, architecture moderne et livraison prête pour la production.",
+      "bullet1": "Développement de sites web et applications sur mesure",
+      "bullet2": "Solutions e-commerce personnalisées : Magento, Adobe Commerce, WooCommerce avec intégration ERP",
+      "bullet3": "Hébergement, déploiement, maintenance, microservices et scalabilité"
+    },
+    "erp": {
+      "title": "ERP & Systèmes d'Information",
+      "summary": "Intégration ERP et optimisation des flux métiers pour structurer les opérations et fiabiliser les données.",
+      "bullet1": "Paramétrage et consultation Sage 100 / Sage X3",
+      "bullet2": "Mise en place et paramétrage ODOO",
+      "bullet3": "Intégration LIMS, CRM, migration et optimisation ERP"
+    },
+    "ai": {
+      "title": "Intelligence Artificielle & Automatisation",
+      "summary": "Agents IA, RAG documentaire et automatisation intelligente pour accélérer les tâches répétitives.",
+      "bullet1": "Modèles IA sur mesure pour ventes, achats et stocks",
+      "bullet2": "Agents IA autonomes pour automatiser les tâches répétitives",
+      "bullet3": "Agent IA ERP pour Sage 100 et ODOO avec création de devis et rapprochement bancaire"
+    },
+    "details": "Détails",
+    "popular": "Populaire",
+    "new": "Nouveau",
+    "learnMore": "En savoir plus",
+    "requestQuote": "Demander un devis"
+  },
+  "projects": {
+    "kicker": "Réalisations",
+    "title": "Projets réalisés",
+    "subtitle": "Un aperçu de projets ERP, IA, web et industrie pensés pour générer un vrai impact opérationnel.",
+    "filters": {
+      "all": "Tous",
+      "ERP": "ERP",
+      "IA": "IA",
+      "Web": "Web",
+      "Industrie": "Industrie"
+    },
+    "items": {
+      "agentErp": {
+        "title": "Agent IA ERP Sage 100",
+        "description": "Automatisation de la création de devis, du rapprochement bancaire et de la gestion des stocks via conversations IA pour le client du négoce import / export.",
+        "tag": "🤖 IA • 🏢 ERP"
+      },
+      "suiviProduction": {
+        "title": "Suivi Production Industrielle",
+        "description": "Monitoring temps réel des arrêts machines avec calcul automatique des indicateurs TRS, TRE et TRG pour le client de l'industrie pharma.",
+        "tag": "🏭 Industrie"
+      },
+      "gestionStock": {
+        "title": "Gestion Stock & Maintenance",
+        "description": "Système de gestion des pièces de rechange et maintenance pour les machines du client de l'industrie pharma.",
+        "tag": "🏭 Industrie"
+      },
+      "ecommerce": {
+        "title": "Site E-commerce Professionnel",
+        "description": "Développement d'un site e-commerce moderne, rapide et évolutif pour vendre en ligne et améliorer l'expérience client.",
+        "tag": "🛒 E-commerce"
+      },
+      "assistantIa": {
+        "title": "Assistant IA documentaire intelligent",
+        "description": "Solution d'assistance qui retrouve rapidement les bonnes informations dans vos documents et visuels pour répondre aux questions métier et aider vos équipes au quotidien.",
+        "tag": "🤖 IA"
+      },
+      "recrutement": {
+        "title": "Application Suivi Recrutement",
+        "description": "Application cloud de suivi des opérations de recrutement et des tâches administratives liées au processus RH pour un cabinet de recrutements.",
+        "tag": "🌐 Web"
+      },
+      "migrationSage": {
+        "title": "Paramétrage et Migration Sage 100",
+        "description": "Audit complet du système informatique, paramétrage de Sage 100 et migration technicofonctionnelle des données existantes pour optimiser la gestion financière et administrative de l'entreprise.",
+        "tag": "🏢 ERP"
+      },
+      "odoo": {
+        "title": "Mise en Place ERP ODOO",
+        "description": "Implémentation complète d'ODOO incluant le paramétrage fonctionnel, la configuration des modules métier et la mise en place de l'infrastructure d'hébergement cloud sécurisée et performante.",
+        "tag": "🏢 ERP"
+      }
+    }
+  },
+  "whyme": {
+    "kicker": "Confiance",
+    "title": "Pourquoi moi ?",
+    "reasons": {
+      "fast": {
+        "title": "Livraison rapide",
+        "text": "Projets structurés Agile/Scrum pour un time-to-market optimal et une exécution claire."
+      },
+      "production": {
+        "title": "Code production-ready",
+        "text": "CI/CD, tests, documentation et bonnes pratiques intégrés dès le départ."
+      },
+      "expertise": {
+        "title": "Expertise rare",
+        "text": "Java + IA + ERP : une combinaison différenciante sur le marché marocain."
+      },
+      "client": {
+        "title": "Suivi client",
+        "text": "Support, maintenance et itérations post-livraison pour sécuriser la valeur créée."
+      }
+    }
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Parlons de votre projet",
+    "subtitle": "Disponible pour des missions freelance, avec une approche claire, rapide et orientée résultat.",
+    "available": "Disponible",
+    "location": "Casablanca, Maroc",
+    "certification": "Certifié EF SET C1 Advanced",
+    "successTitle": "Message envoyé",
+    "successMessage": "Je reviens vers vous rapidement.",
+    "sendError": "Impossible d'envoyer le message pour le moment.",
+    "form": {
+      "fullName": "Nom complet",
+      "professionalEmail": "Email professionnel",
+      "needTypeLabel": "Type de besoin",
+      "budgetLabel": "Budget estimé",
+      "messageLabel": "Message",
+      "sendButton": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "chooseNeed": "Choisir un besoin",
+      "chooseBudget": "Choisir un budget",
+      "describeProject": "Décrivez votre projet, vos objectifs et vos contraintes.",
+      "options": {
+        "needWebdev": "Développement Web",
+        "needErp": "ERP",
+        "needAi": "Agent IA",
+        "needOther": "Autre",
+        "budgetSmall": "< 5 000 MAD",
+        "budgetMedium": "5K–20K MAD",
+        "budgetLarge": "20K–50K MAD",
+        "budgetXL": "> 50K MAD"
+      },
+      "validation": {
+        "nameRequired": "Le nom est requis",
+        "emailInvalid": "Email invalide",
+        "needRequired": "Choisissez un besoin",
+        "budgetRequired": "Choisissez un budget",
+        "messageMin": "Le message doit contenir au moins 10 caractères"
+      }
+    }
+  },
+  "techstack": {
+    "kicker": "Stack",
+    "title": "Mon arsenal technologique",
+    "groups": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "ai": "IA & Data",
+      "erp": "ERP",
+      "devops": "DevOps",
+      "db": "BDD"
+    }
+  },
+  "footer": {
+    "tagline": "Construisons l'avenir digital ensemble.",
+    "projects": "Projets",
+    "copyright": "© 2025 Hamza RABIH — Casablanca, Maroc"
+  }
+}

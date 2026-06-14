@@ -4,18 +4,21 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Code2, Menu, X } from "lucide-react";
-
-const links = [
-  { label: "À propos", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Projets", href: "#projects" },
-  { label: "Contact", href: "#contact" }
-];
+import { useLanguage } from "@/lib/LanguageContext";
+import LanguageSwitcher from "@/app/components/LanguageSwitcher";
 
 export default function Navbar() {
+  const { t } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [progress, setProgress] = useState(0);
+
+  const links = [
+    { label: t("navbar.about"), href: "#about" },
+    { label: t("navbar.services"), href: "#services" },
+    { label: t("navbar.projects"), href: "#projects" },
+    { label: t("navbar.contact"), href: "#contact" }
+  ];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -50,9 +53,10 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:flex">
+        <div className="hidden items-center gap-4 md:flex">
+          <LanguageSwitcher />
           <a href="#contact" className="cta-button animate-pulseGlow">
-            Discutons de votre projet
+            {t("hero.cta")}
             <ArrowRight className="h-4 w-4" />
           </a>
         </div>
@@ -61,7 +65,7 @@ export default function Navbar() {
           type="button"
           onClick={() => setIsOpen((value) => !value)}
           className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-text-primary md:hidden"
-          aria-label="Ouvrir le menu"
+          aria-label={t("navbar.openMenu")}
         >
           {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -89,7 +93,7 @@ export default function Navbar() {
                 ))}
               </nav>
               <a href="#contact" onClick={() => setIsOpen(false)} className="cta-button w-full justify-center">
-                Discutons de votre projet
+                {t("hero.cta")}
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>
