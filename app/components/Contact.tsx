@@ -11,7 +11,7 @@ export default function Contact() {
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.45 }} className="mb-10 max-w-3xl">
           <p className="section-kicker">Contact</p>
           <h2 className="mt-4 section-title">Parlons de votre projet</h2>
-          <p className="mt-4 section-copy">Disponible pour des missions freelance à Casablanca, avec une approche claire, rapide et orientée résultat.</p>
+          <p className="mt-4 section-copy">Disponible pour des missions freelance, avec une approche claire, rapide et orientée résultat.</p>
         </motion.div>
 
         <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">

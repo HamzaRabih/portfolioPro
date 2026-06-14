@@ -53,7 +53,7 @@ export default function Hero() {
         <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }} className="max-w-2xl">
           <span className="section-kicker">Casablanca, Maroc</span>
           <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight sm:text-5xl lg:text-7xl">
-            Ingénieur Fullstack <span className="text-gradient">& Expert IA</span>
+            Ingénieur Fullstack <span className="text-gradient"> Expert ERP &  IA</span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-8 text-text-secondary sm:text-lg">
             Je transforme vos processus métier en solutions digitales intelligentes pour gagner du temps, fiabiliser l'exécution et accélérer la croissance.

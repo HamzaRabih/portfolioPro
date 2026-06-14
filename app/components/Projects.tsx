@@ -14,7 +14,7 @@ const projects: ProjectItem[] = [
     stack: ["LangGraph", "LangChain", "Java Spring Boot", "RAG"],
     tag: "🤖 IA • 🏢 ERP",
     color: "from-accent-purple via-violet-500 to-fuchsia-500",
-    category: "ERP"
+    category: ["ERP", "IA"]
   },
   {
     title: "Suivi Production Industrielle",
@@ -55,6 +55,22 @@ const projects: ProjectItem[] = [
     tag: "🌐 Web",
     color: "from-emerald-500 via-teal-400 to-cyan-300",
     category: "Web"
+  },
+  {
+    title: "Parametrage et Migration Sage 100",
+    description: "Audit complet du système informatique, paramétrage de Sage 100 et migration technicofonctionnelle des données existantes pour optimiser la gestion financière et administrative de l'entreprise.",
+    stack: ["Sage 100", "SQL Server", "ETL"],
+    tag: "🏢 ERP",
+    color: "from-accent-purple via-violet-500 to-fuchsia-500",
+    category: "ERP"
+  },
+  {
+    title: "Mise en Place ERP ODOO",
+    description: "Implémentation complète d'ODOO incluant le paramétrage fonctionnel, la configuration des modules métier et la mise en place de l'infrastructure d'hébergement cloud sécurisée et performante.",
+    stack: ["ODOO", "Python", "PostgreSQL", "AWS"],
+    tag: "🏢 ERP",
+    color: "from-accent-purple via-violet-500 to-fuchsia-500",
+    category: "ERP"
   }
 ];
 
@@ -66,7 +82,12 @@ export default function Projects() {
       return projects;
     }
 
-    return projects.filter((project) => project.category === activeTab);
+    return projects.filter((project) => {
+      if (Array.isArray(project.category)) {
+        return project.category.includes(activeTab);
+      }
+      return project.category === activeTab;
+    });
   }, [activeTab]);
 
   return (

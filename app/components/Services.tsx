@@ -13,8 +13,8 @@ const services: ServiceItem[] = [
     summary: "Développement d'applications sur mesure, architecture moderne et livraison prête pour la production.",
     bullets: [
       "Développement de sites web et applications sur mesure",
-      "Solutions e-commerce avec WooCommerce, Magento ou Adobe Commerce",
-      "Hébergement, déploiement, maintenance et microservices"
+      "Solutions e-commerce personnalisées : Magento, Adobe Commerce avec intégration ERP",
+      "Hébergement, déploiement, maintenance, microservices et scalabilité"
     ],
     stack: ["Java", "Angular", "Next.js", "Docker"],
     badge: "Populaire"
