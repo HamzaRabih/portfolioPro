@@ -52,7 +52,7 @@ export default function Services() {
   const selectedService = services.find((s) => s.id === selectedServiceId) ?? null;
 
   return (
-    <section id="services" className="scroll-mt-28 py-24 lg:py-32">
+    <section id="services" className="scroll-mt-28 py-14 lg:py-20">
       <div className="section-shell">
         <motion.div
           initial={{ opacity: 0, y: 24 }}

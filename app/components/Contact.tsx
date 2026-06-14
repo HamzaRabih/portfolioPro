@@ -9,7 +9,7 @@ export default function Contact() {
   const { t } = useLanguage();
 
   return (
-    <section id="contact" className="scroll-mt-28 py-24 lg:py-32">
+    <section id="contact" className="scroll-mt-28 py-14 lg:py-20">
       <div className="section-shell">
         <motion.div
           initial={{ opacity: 0, y: 24 }}

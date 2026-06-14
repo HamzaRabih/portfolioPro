@@ -22,7 +22,7 @@ export default function WhyMe() {
   }));
 
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-14 lg:py-20">
       <div className="section-shell">
         <motion.div
           initial={{ opacity: 0, y: 24 }}

@@ -51,7 +51,7 @@ export default function Hero() {
   }));
 
   return (
-    <section className="relative flex min-h-screen items-center py-32 lg:py-40" id="top">
+    <section className="relative flex min-h-screen items-center pt-32 pb-16 lg:pt-40 lg:pb-20" id="top">
       <div className="section-shell grid gap-12 lg:grid-cols-2 lg:gap-20">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
           <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-text-secondary">
